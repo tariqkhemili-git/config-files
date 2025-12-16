@@ -1,0 +1,241 @@
+watch_stylesheet: true
+watch_config: true
+debug: false
+
+bars:
+  primary-bar:
+    enabled: true
+    screens: ["*"]
+    class_name: "yasb-bar"
+    alignment:
+      position: "top"
+      center: false
+
+    # Keep the BAR itself fully transparent (pills are styled via CSS).
+    # If you enable blur_effect here, Windows will blur the whole bar area.
+    blur_effect:
+      enabled: false
+      acrylic: false
+      dark_mode: true
+      round_corners: false
+      border_color: None
+
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+
+    dimensions:
+      width: "100%"
+      height: 36
+
+    padding:
+      top: 6
+      left: 10
+      bottom: 0
+      right: 10
+
+    widgets:
+      left: ["power_menu", "apps", "media"]
+      center: ["komorebi_workspaces", "active_window"]
+      right: ["weather", "wifi", "bluetooth", "battery", "volume", "date", "clock"]
+
+widgets:
+  # --- Left ---
+  power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+      label: "\ue62a"
+      uptime: true
+      blur: false
+      blur_background: true
+      animation_duration: 200
+      button_row: 5
+      buttons:
+        shutdown: ["\ue7e8", "Shut Down"]
+        restart: ["\uead2", "Restart"]
+        signout: ["\udb80\udf43", "Sign out"]
+        hibernate: ["\uf28e", "Hibernate"]
+        sleep: ["⏾", "Sleep"]
+        cancel: ["", "Cancel"]
+
+  apps:
+    type: "yasb.applications.ApplicationsWidget"
+    options:
+      container_padding:
+        top: 0
+        left: 8
+        bottom: 0
+        right: 8
+      label: "{data}"
+      # Font icons (Nerd Font / Font Awesome) — no extra icon packs needed.
+      app_list:
+        - { icon: "\uf0a2", launch: "notification_center" }  # bell
+        - { icon: "\uf002", launch: "search" }               # search
+        - { icon: "\uf437", launch: "cmd /c Taskmgr" }       # task manager
+        - { icon: "\uf489", launch: "wt.exe" }               # windows terminal
+
+  media:
+    type: "yasb.media.MediaWidget"
+    options:
+      label: "<span class=\"icon\">\uf001</span> {title}"
+      label_alt: "<span class=\"icon\">\uf001</span> {title} <span class=\"muted\">— {artist}</span>"
+      hide_empty: true
+      max_field_size:
+        label: 40
+        label_alt: 60
+      show_thumbnail: false
+      controls_only: false
+      controls_left: false
+      controls_hide: true
+      callbacks:
+        on_left: "do_nothing"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
+      media_menu_icons:
+        play: "\ue768"
+        pause: "\ue769"
+        prev_track: "\ue892"
+        next_track: "\ue893"
+
+  # --- Center ---
+  komorebi_workspaces:
+    type: "komorebi.workspaces.WorkspaceWidget"
+    options:
+      label_offline: "⚡ Offline"
+      label_workspace_btn: "{index}"
+      label_workspace_active_btn: "{index}"
+      label_workspace_populated_btn: "{index}"
+      label_default_name: "{index}"
+      label_zero_index: false
+      hide_empty_workspaces: false
+      hide_if_offline: false
+      animation: true
+      container_padding:
+        top: 0
+        left: 2
+        bottom: 0
+        right: 2
+
+  active_window:
+    type: "yasb.active_window.ActiveWindowWidget"
+    options:
+      label: "<span class=\"icon\">\uf2d2</span> {win[title]}"
+      label_alt: "{win[class_name]} • {win[process][name]}"
+      label_no_window: ""
+      label_icon: false
+      max_length: 60
+      max_length_ellipsis: "..."
+      monitor_exclusive: true
+
+  # --- Right ---
+  weather:
+    type: "yasb.weather.WeatherWidget"
+    options:
+      label: "<span class=\"icon\">{icon}</span> {temp}"
+      label_alt: "{location}: Min {min_temp}, Max {max_temp}, Humidity {humidity}"
+      # Keep your existing API key here (do not paste it into public configs)
+      api_key: "YOUR_WEATHER_API_KEY"
+      show_alerts: true
+      update_interval: 600
+      hide_decimal: true
+      units: "metric"
+      location: "auto:ip"
+      callbacks:
+        on_left: "toggle_card"
+        on_middle: "do_nothing"
+        on_right: "toggle_label"
+      weather_card:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        distance: 6
+        icon_size: 64
+
+  wifi:
+    type: "yasb.wifi.WifiWidget"
+    options:
+      label: "<span class=\"icon\">{wifi_icon}</span>"
+      update_interval: 5000
+      ethernet_icon: "\ue673"
+      ethernet_label_alt: "{ip_addr}"
+      animation:
+        enabled: true
+        duration: 120
+        type: "fadeInOut"
+      menu_config:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "System"
+        alignment: "right"
+        direction: "down"
+        offset_top: 6
+        offset_left: 0
+      callbacks:
+        on_left: "toggle_menu"
+        on_middle: "toggle_label"
+        on_right: "exec cmd.exe /c start ms-settings:network"
+      container_padding:
+        top: 2
+        bottom: 2
+        left: 8
+        right: 10
+
+  bluetooth:
+    type: "yasb.bluetooth.BluetoothWidget"
+    options:
+      label: "<span class=\"icon\">{icon}</span> {device_count}"
+      label_alt: "{device_name}"
+      label_no_device: "No devices"
+      label_device_separator: ", "
+      max_length: 18
+      max_length_ellipsis: "..."
+      icons:
+        bluetooth_on: "\udb80\udcaf"
+        bluetooth_off: "\udb80\udcb2"
+        bluetooth_connected: "\udb80\udcb1"
+      callbacks:
+        on_left: "toggle_label"
+        on_right: "exec cmd.exe /c start ms-settings:bluetooth"
+
+  battery:
+    type: "yasb.battery.BatteryWidget"
+    options:
+      label: "<span class=\"icon\">{icon}</span> {percent}%"
+      label_alt: "<span class=\"icon\">{icon}</span> {percent}%"
+      callbacks:
+        on_left: "toggle_label"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"
+      charging_options:
+        icon_format: "{charging_icon}"
+
+  volume:
+    type: "yasb.volume.VolumeWidget"
+    options:
+      label: "<span class=\"icon\">{icon}</span> {volume[percent]}%"
+      label_alt: "{volume[percent]}%"
+      volume_icons: ["\ueee8", "\uf026", "\uf027", "\uf027", "\uf028"]
+      callbacks:
+        on_right: "exec cmd.exe /c start ms-settings:sound"
+
+  date:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "<span class=\"icon\">\uf073</span> {%a %d %b}"
+      label_alt: "{%A, %d %B}"
+      timezones: []
+
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "<span class=\"icon\">\uf017</span> {%H:%M}"
+      label_alt: "{%H:%M:%S}"
+      timezones: []
+      callbacks:
+        on_left: "do_nothing"
+        on_middle: "do_nothing"
+        on_right: "do_nothing"

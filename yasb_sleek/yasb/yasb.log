@@ -1,0 +1,221 @@
+2025-12-16 01:53:26,917 [INFO] [MainThread] [root/log.py:69]: YASB v1.8.6
+2025-12-16 01:53:26,918 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.4
+2025-12-16 01:53:26,918 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-12-16 01:53:27,145 [INFO] [MainThread] [root/service.py:48]: AudioOutputService starting...
+2025-12-16 01:53:27,945 [INFO] [MainThread] [root/bar_manager.py:85]: Starting KomorebiEventListener...
+2025-12-16 01:53:27,945 [INFO] [MainThread] [root/bar_manager.py:85]: Starting SystemEventListener...
+2025-12-16 01:53:27,946 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\lghtp\.config\yasb
+2025-12-16 01:53:27,984 [INFO] [Dummy-5] [root/event_listener.py:51]: Created named pipe yasb-0401d550-da22-11f0-a6e4-c8154e26ac0e
+2025-12-16 01:53:28,002 [INFO] [MainThread] [root/update_service.py:409]: Background update checker started
+2025-12-16 01:53:28,002 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-12-16 01:53:28,004 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-12-16 01:53:28,087 [INFO] [Dummy-5] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-0401d550-da22-11f0-a6e4-c8154e26ac0e
+2025-12-16 01:53:28,174 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:53:28,174 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:28,175 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:38,198 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:53:38,198 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:38,199 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:38,207 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:53:48,243 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:53:48,243 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:48,244 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:48,244 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:53:58,506 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:53:58,506 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:58,507 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:53:58,507 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:08,651 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:08,651 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:08,652 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:08,652 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:18,806 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:18,806 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:18,806 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:18,822 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:28,832 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:28,833 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:28,833 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:28,833 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:38,848 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:38,848 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:38,848 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:38,849 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:48,866 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:48,866 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:48,867 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:48,869 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:58,877 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:54:58,877 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:58,877 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:54:58,878 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:08,901 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:08,901 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:08,901 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:08,907 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:18,906 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:18,906 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:18,906 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:18,922 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:28,940 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:28,940 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:28,941 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:28,941 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:38,970 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:38,970 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:38,971 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:38,971 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:48,989 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:48,989 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:48,990 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:48,997 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:59,095 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:55:59,095 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:59,096 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:55:59,096 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:09,663 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:09,663 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:09,664 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:09,672 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:19,684 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:19,684 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:19,684 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:19,685 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:29,721 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:29,721 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:29,721 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:29,722 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:39,749 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:39,749 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:39,749 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:39,749 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:49,763 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:49,763 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:49,764 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:49,764 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:59,780 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:56:59,780 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:59,780 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:56:59,782 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:09,808 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:09,809 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:09,809 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:09,809 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:19,827 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:19,827 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:19,828 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:19,830 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:29,847 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:29,848 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:29,848 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:29,848 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:39,862 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:39,862 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:39,862 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:39,862 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:50,107 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:57:50,107 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:50,107 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:57:50,108 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:00,172 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:00,172 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:00,173 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:00,173 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:10,202 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:10,202 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:10,202 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:10,207 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:20,217 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:20,217 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:20,217 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:20,220 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:30,285 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:30,286 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:30,286 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:30,288 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:40,302 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:40,302 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:40,302 [WARNING] [MainThread] [root/weather.py:594]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2025-12-16 01:58:40,303 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2025-12-16 01:58:41,669 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: stop
+2025-12-16 01:58:41,669 [INFO] [Thread-1 (_run_server)] [root/controller.py:35]: Exiting Application from CLI...
+2025-12-16 01:58:41,780 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-12-16 01:58:41,780 [DEBUG] [Thread-1 (_run_server)] [cli_server/cli_server.py:206]: CLI server stopped
+2025-12-16 01:58:42,030 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping KomorebiEventListener...
+2025-12-16 01:58:42,030 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping SystemEventListener...
+2025-12-16 01:58:42,063 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-12-16 01:58:42,075 [INFO] [Dummy-5] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-12-16 01:58:42,075 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-12-16 01:58:42,078 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-12-16 01:58:42,356 [INFO] [MainThread] [root/log.py:69]: YASB v1.8.6
+2025-12-16 01:58:42,356 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.4
+2025-12-16 01:58:42,356 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-12-16 01:58:42,793 [INFO] [MainThread] [root/service.py:39]: AudioInputService starting...
+2025-12-16 01:58:42,819 [INFO] [MainThread] [root/service.py:48]: AudioOutputService starting...
+2025-12-16 01:58:43,291 [INFO] [MainThread] [core.utils.widgets.taskbar.window_manager/window_manager.py:191]: TaskbarWindowManager is starting...
+2025-12-16 01:58:43,387 [INFO] [MainThread] [root/bar_manager.py:85]: Starting WindowsNotificationEventListener...
+2025-12-16 01:58:43,388 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\lghtp\.config\yasb
+2025-12-16 01:58:43,412 [INFO] [MainThread] [root/update_service.py:409]: Background update checker started
+2025-12-16 01:58:43,413 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-12-16 01:58:43,413 [DEBUG] [Dummy-5] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-12-16 01:59:01,800 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: stop
+2025-12-16 01:59:01,800 [INFO] [Thread-1 (_run_server)] [root/controller.py:35]: Exiting Application from CLI...
+2025-12-16 01:59:01,906 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-12-16 01:59:01,906 [DEBUG] [Thread-1 (_run_server)] [cli_server/cli_server.py:206]: CLI server stopped
+2025-12-16 01:59:01,909 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping WindowsNotificationEventListener...
+2025-12-16 01:59:01,910 [INFO] [MainThread] [core.utils.widgets.taskbar.window_manager/window_manager.py:218]: TaskbarWindowManager stopped
+2025-12-16 01:59:01,911 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-12-16 01:59:01,921 [DEBUG] [Dummy-5] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-12-16 01:59:01,922 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-12-16 01:59:02,453 [INFO] [MainThread] [root/log.py:69]: YASB v1.8.6
+2025-12-16 01:59:02,453 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.4
+2025-12-16 01:59:02,453 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-12-16 01:59:02,803 [INFO] [MainThread] [root/bar_manager.py:85]: Starting KomorebiEventListener...
+2025-12-16 01:59:02,804 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\lghtp\.config\yasb
+2025-12-16 01:59:02,826 [INFO] [Dummy-5] [root/event_listener.py:51]: Created named pipe yasb-cb991dd7-da22-11f0-b06b-c8154e26ac0e
+2025-12-16 01:59:02,838 [INFO] [MainThread] [root/update_service.py:409]: Background update checker started
+2025-12-16 01:59:02,838 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-12-16 01:59:02,839 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-12-16 01:59:02,884 [INFO] [Dummy-5] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-cb991dd7-da22-11f0-b06b-c8154e26ac0e
+2025-12-16 01:59:28,262 [INFO] [MainThread] [root/controller.py:35]: Exiting Application from tray...
+2025-12-16 01:59:28,369 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-12-16 01:59:28,369 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-12-16 01:59:28,652 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping KomorebiEventListener...
+2025-12-16 01:59:28,653 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-12-16 01:59:28,665 [DEBUG] [Dummy-6] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-12-16 01:59:28,665 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-12-16 01:59:28,668 [INFO] [Dummy-5] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-12-16 01:59:35,839 [INFO] [MainThread] [root/log.py:69]: YASB v1.8.6
+2025-12-16 01:59:35,839 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.4
+2025-12-16 01:59:35,839 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-12-16 01:59:36,215 [INFO] [MainThread] [root/bar_manager.py:85]: Starting KomorebiEventListener...
+2025-12-16 01:59:36,215 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\lghtp\.config\yasb
+2025-12-16 01:59:36,245 [INFO] [Dummy-5] [root/event_listener.py:51]: Created named pipe yasb-df834e3a-da22-11f0-98d7-c8154e26ac0e
+2025-12-16 01:59:36,257 [INFO] [MainThread] [root/update_service.py:409]: Background update checker started
+2025-12-16 01:59:36,257 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-12-16 01:59:36,258 [DEBUG] [Dummy-8] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-12-16 01:59:36,314 [INFO] [Dummy-5] [root/event_listener.py:125]: Komorebi connected to named pipe: yasb-df834e3a-da22-11f0-98d7-c8154e26ac0e
+2025-12-16 02:00:09,186 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:253]: CLI server received command: stop
+2025-12-16 02:00:09,186 [INFO] [Thread-1 (_run_server)] [root/controller.py:35]: Exiting Application from CLI...
+2025-12-16 02:00:09,287 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-12-16 02:00:09,287 [DEBUG] [Thread-1 (_run_server)] [cli_server/cli_server.py:206]: CLI server stopped
+2025-12-16 02:00:09,546 [INFO] [MainThread] [root/bar_manager.py:92]: Stopping KomorebiEventListener...
+2025-12-16 02:00:09,547 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-12-16 02:00:09,549 [DEBUG] [Dummy-8] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-12-16 02:00:09,557 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing
+2025-12-16 02:00:09,587 [INFO] [Dummy-5] [root/event_listener.py:92]: Attempting to reconnect to Komorebi...
+2025-12-16 02:00:10,047 [INFO] [MainThread] [root/log.py:69]: YASB v1.8.6
+2025-12-16 02:00:10,047 [INFO] [Thread-1 (_run_server)] [cli_server/cli_server.py:212]: CLI server started v1.1.4
+2025-12-16 02:00:10,047 [INFO] [MainThread] [cli_server/cli_server.py:104]: Log pipe server started
+2025-12-16 02:00:10,397 [INFO] [MainThread] [root/service.py:48]: AudioOutputService starting...
+2025-12-16 02:00:10,814 [INFO] [MainThread] [root/watcher.py:54]: Created file watcher for path C:\Users\lghtp\.config\yasb
+2025-12-16 02:00:10,862 [INFO] [MainThread] [root/update_service.py:409]: Background update checker started
+2025-12-16 02:00:10,862 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:215]: Starting (proactor: <_IocpProactor overlapped#=0 result#=0>)...
+2025-12-16 02:00:10,863 [DEBUG] [Dummy-5] [qasync._windows._EventWorker/_windows.py:195]: Thread started
+2025-12-16 02:00:10,912 [INFO] [MainThread] [root/api.py:69]: Fetching new weather data at 2025-12-16 02:00:10.912641
+2025-12-16 02:00:24,537 [INFO] [MainThread] [root/controller.py:35]: Exiting Application from tray...
+2025-12-16 02:00:24,648 [INFO] [MainThread] [cli_server/cli_server.py:112]: Log pipe server stopped
+2025-12-16 02:00:24,648 [DEBUG] [MainThread] [cli_server/cli_server.py:206]: CLI server stopped
+2025-12-16 02:00:24,938 [DEBUG] [MainThread] [qasync._windows._EventPoller/_windows.py:220]: Stopping worker thread...
+2025-12-16 02:00:24,944 [DEBUG] [Dummy-5] [qasync._windows._EventWorker/_windows.py:204]: Exiting thread
+2025-12-16 02:00:24,947 [DEBUG] [MainThread] [qasync._windows._IocpProactor/_windows.py:78]: Closing

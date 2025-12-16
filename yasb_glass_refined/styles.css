@@ -1,0 +1,227 @@
+:root {
+  /* Glass tokens */
+  --glass-bg: rgba(17, 17, 27, 0.38);
+  --glass-bg-hover: rgba(17, 17, 27, 0.54);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-border-hover: rgba(255, 255, 255, 0.22);
+
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.68);
+
+  --radius-pill: 999px;
+  --radius-pop: 16px;
+}
+
+/* Tooltips */
+QToolTip {
+  margin: 6px;
+  color: var(--text);
+  font-size: 12px;
+  background-color: rgba(17, 17, 27, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+}
+
+/* Global */
+* {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "JetBrainsMono Nerd Font Propo", "JetBrainsMono Nerd Font", "JetBrains Mono", "Segoe UI";
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Bar window stays fully transparent */
+.yasb-bar {
+  background-color: transparent;
+}
+
+/* Module pill */
+.widget {
+  padding: 6px 12px;
+  margin: 0 6px;
+  background-color: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-pill);
+}
+
+.widget:hover {
+  background-color: var(--glass-bg-hover);
+  border-color: var(--glass-border-hover);
+}
+
+.widget .label {
+  padding: 0;
+  margin: 0;
+}
+
+.icon {
+  font-family: "JetBrainsMono Nerd Font Propo", "JetBrainsMono Nerd Font";
+  color: var(--muted);
+  margin-right: 8px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Workspaces: keep the outer pill, make the inner indicators feel 'inset' */
+.komorebi-workspaces .ws-btn {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: var(--radius-pill);
+  min-width: 10px;
+  height: 10px;
+  padding: 0;
+  margin: 0 4px;
+}
+
+.komorebi-workspaces .ws-btn:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.komorebi-workspaces .ws-btn.populated {
+  background-color: rgba(137, 180, 250, 0.22);
+  border-color: rgba(137, 180, 250, 0.22);
+}
+
+.komorebi-workspaces .ws-btn.active {
+  min-width: 34px;
+  background-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.komorebi-workspaces .float-override {
+  color: rgba(166, 227, 161, 0.95);
+  padding-left: 6px;
+}
+
+/* Systray */
+.systray .pinned-container {
+  background: transparent;
+}
+
+.systray .button {
+  border-radius: 10px;
+  padding: 2px 3px;
+}
+
+.systray .button:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.systray .unpinned-visibility-btn {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 10px;
+  height: 20px;
+  width: 18px;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.systray .unpinned-visibility-btn:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+/* Taskbar */
+.taskbar-widget {
+  padding: 0;
+  margin: 0;
+}
+
+.taskbar-widget .app-container {
+  padding: 0 6px;
+}
+
+.taskbar-widget .app-container:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+
+.taskbar-widget .app-container .app-title {
+  padding-left: 4px;
+}
+
+/* Active window */
+.active-window-widget .label,
+.active_window-widget .label {
+  color: var(--text);
+}
+
+/* Language menu */
+.language-menu {
+  background-color: rgba(17, 17, 27, 0.70);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-pop);
+  min-width: 300px;
+}
+
+.language-menu .header,
+.language-menu .footer {
+  font-family: "Segoe UI";
+  font-size: 12px;
+  font-weight: 600;
+  padding: 12px;
+  background-color: rgba(17, 17, 27, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.language-menu .footer {
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.70);
+}
+
+.language-menu .menu-item {
+  height: 36px;
+  padding: 8px 38px 9px 16px;
+  border-radius: 12px;
+}
+
+.language-menu .menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.language-menu .menu-item:pressed {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Calendar popup */
+.calendar {
+  background-color: rgba(17, 17, 27, 0.70);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-pop);
+}
+
+.calendar .calendar-table,
+.calendar .calendar-table::item {
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  border: none;
+  outline: none;
+}
+
+.calendar .calendar-table::item:selected {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+}
+
+.calendar .day-label,
+.calendar .month-label,
+.calendar .date-label {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.calendar .date-label {
+  font-size: 84px;
+  font-weight: 900;
+  margin-top: -18px;
+}
+
+/* Audio menu (volume) */
+.audio-menu {
+  background-color: rgba(17, 17, 27, 0.70);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-pop);
+}

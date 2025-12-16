@@ -5,23 +5,23 @@ komorebi:
   start_command: komorebic start --whkd
   stop_command: komorebic stop --whkd
   reload_command: komorebic stop --whkd && komorebic start --whkd
-bars:
-  primary-bar:
-    enabled: true
-    screens:
-    - '*'
-    class_name: yasb-bar
-    animation:
+  bars:
+    primary-bar:
       enabled: true
-      duration: 220
-    alignment:
-      position: top
-      center: false
-    blur_effect:
-      enabled: false
-    window_flags:
-      always_on_top: false
-      windows_app_bar: true
+      screens:
+      - '*'
+      class_name: yasb-bar
+      animation:
+        enabled: true
+        duration: 220
+      alignment:
+        position: top
+        center: true
+      blur_effect:
+        enabled: false
+      window_flags:
+        always_on_top: false
+        windows_app_bar: true
     dimensions:
       width: 100%
       height: 36

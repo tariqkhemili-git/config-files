@@ -9,7 +9,7 @@ bars:
     class_name: "yasb-bar"
     alignment:
       position: "top"
-      center: false
+      center: true
 
     # Keep the BAR itself fully transparent (pills are styled via CSS).
     # If you enable blur_effect here, Windows will blur the whole bar area.

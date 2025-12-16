@@ -1,0 +1,31 @@
+Copyright: Copyright 2020 The JetBrains Mono Project Authors
+CopyrightUrl: https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt
+ElevationRequirement: elevatesSelf
+InstallerLocale: en-US
+InstallerType: wix
+Installers:
+- Architecture: neutral
+  InstallerSha256: 0614FAFD0C365076ADBD06E10AC914229EE700FBC7EC92BE94D1899A45777D8F
+  InstallerUrl: https://github.com/DevelopersCommunity/wix-JetBrainsMonoNF/releases/download/v3.3.0/JetBrainsMono.msi
+  ProductCode: '{4365E60C-C438-49EE-AC80-5E5CCD3EF342}'
+License: SIL Open Font License 1.1
+LicenseUrl: https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt
+ManifestType: merged
+ManifestVersion: 1.6.0
+PackageIdentifier: DEVCOM.JetBrainsMonoNerdFont
+PackageLocale: en-US
+PackageName: JetBrainsMono Nerd Font
+PackageVersion: 3.3.0
+Publisher: DEVCOM
+ShortDescription: "JetBrains Mono \u2013 the free and open-source typeface for developers"
+Tags:
+- font
+- font-install
+- font-installation
+- font-installer
+- fonts
+- installer
+- jetbrains-mono
+- nerd-font
+- nerd-fonts
+- wix-installer

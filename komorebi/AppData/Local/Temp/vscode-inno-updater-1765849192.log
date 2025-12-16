@@ -1,0 +1,18 @@
+Dec 16 01:39:52.060 INFO Removing files from base directory of "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\Code - Insiders.exe", preserving commit folder: 0d1ac13bc4
+Dec 16 01:39:52.060 INFO remove_files: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\Code - Insiders.exe", commit: 0d1ac13bc4
+Dec 16 01:39:52.060 INFO Reading top-level directory: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders"
+Dec 16 01:39:52.060 INFO Skipping commit folder: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\0d1ac13bc4"
+Dec 16 01:39:52.060 INFO Processing bin directory: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin"
+Dec 16 01:39:52.060 INFO Skipping non-old file in bin: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\code-insiders"
+Dec 16 01:39:52.060 INFO Skipping non-old file in bin: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\code-insiders.cmd"
+Dec 16 01:39:52.060 INFO Skipping non-old file in bin: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin\\code-tunnel-insiders.exe"
+Dec 16 01:39:52.060 INFO Skipping code_path executable: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\Code - Insiders.exe"
+Dec 16 01:39:52.060 INFO Skipping VisualElementsManifest.xml: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\Code - Insiders.VisualElementsManifest.xml"
+Dec 16 01:39:52.060 INFO Skipping unins file: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\unins000.dat"
+Dec 16 01:39:52.060 INFO Skipping unins file: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\unins000.exe"
+Dec 16 01:39:52.060 INFO Skipping unins file: "C:\\Users\\lghtp\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\unins000.msg"
+Dec 16 01:39:52.060 INFO Collected all directories and file handles for removal
+Dec 16 01:39:52.060 INFO All file handles marked for deletion
+Dec 16 01:39:52.060 INFO All files deleted
+Dec 16 01:39:52.060 INFO File removal operation completed
+Dec 16 01:39:52.060 INFO Successfully completed file removal operation

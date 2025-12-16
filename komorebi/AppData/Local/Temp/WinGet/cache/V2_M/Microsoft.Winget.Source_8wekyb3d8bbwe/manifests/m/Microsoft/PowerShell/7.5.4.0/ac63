@@ -1,0 +1,67 @@
+Author: Microsoft Corporation
+Commands:
+- pwsh
+Copyright: Copyright (c) Microsoft Corporation
+CopyrightUrl: https://github.com/PowerShell/PowerShell/blob/master/LICENSE.txt
+Description: 'PowerShell is a cross-platform (Windows, Linux, and macOS) automation
+  and configuration tool/framework that works well with your existing tools and is
+  optimized for dealing with structured data (e.g. JSON, CSV, XML, etc.), REST APIs,
+  and object models.
+
+  It includes a command-line shell, an associated scripting language and a framework
+  for processing cmdlets.'
+Documentations:
+- DocumentLabel: Product Documentation
+  DocumentUrl: https://learn.microsoft.com/powershell
+- DocumentLabel: FAQ
+  DocumentUrl: https://github.com/PowerShell/PowerShell/blob/master/docs/FAQ.md
+InstallModes:
+- interactive
+- silent
+- silentWithProgress
+InstallerType: wix
+Installers:
+- Architecture: x64
+  InstallerSha256: 84A39D39F113F884333686C4DF70BC6C517F5B5D3982D88B4A0139F10EBB3FCB
+  InstallerUrl: https://github.com/PowerShell/PowerShell/releases/download/v7.5.4/PowerShell-7.5.4-win-x64.msi
+  ProductCode: '{E8159677-ACF8-4D64-9D36-5C36B8BBEA39}'
+- Architecture: x86
+  InstallerSha256: 397126D6C186ECF0A5F6F572D920E87F8602B728BE5B299B3401F34FB168B507
+  InstallerUrl: https://github.com/PowerShell/PowerShell/releases/download/v7.5.4/PowerShell-7.5.4-win-x86.msi
+  ProductCode: '{C0EB62EC-3584-4297-9585-00376F6598E6}'
+- Architecture: arm
+  InstallerSha256: B7757B4D2477CE3A4426D87B1B84D827B2272F83C75C1C0C9FBC21264DA3ADCE
+  InstallerUrl: https://github.com/PowerShell/PowerShell/releases/download/v7.5.4/PowerShell-7.5.4-win-arm64.msi
+  ProductCode: '{65823C8A-B1A9-40BD-AB10-D8174890930C}'
+- Architecture: arm64
+  InstallerSha256: B7757B4D2477CE3A4426D87B1B84D827B2272F83C75C1C0C9FBC21264DA3ADCE
+  InstallerUrl: https://github.com/PowerShell/PowerShell/releases/download/v7.5.4/PowerShell-7.5.4-win-arm64.msi
+  ProductCode: '{65823C8A-B1A9-40BD-AB10-D8174890930C}'
+License: MIT
+LicenseUrl: https://github.com/PowerShell/PowerShell/blob/master/LICENSE.txt
+ManifestType: merged
+ManifestVersion: 1.10.0
+MinimumOSVersion: 10.0.17763.0
+Moniker: pwsh
+PackageIdentifier: Microsoft.PowerShell
+PackageLocale: en-US
+PackageName: PowerShell
+PackageUrl: https://microsoft.com/PowerShell
+PackageVersion: 7.5.4.0
+Publisher: Microsoft Corporation
+PublisherSupportUrl: https://github.com/PowerShell/PowerShell/issues
+PublisherUrl: https://github.com/PowerShell/PowerShell/
+ReleaseDate: 2025-10-20
+ReleaseNotesUrl: https://github.com/PowerShell/PowerShell/releases/tag/v7.5.4
+Scope: machine
+ShortDescription: PowerShell is a cross-platform task automation solution made up
+  of a command-line shell, a scripting language, and a configuration management framework.
+  PowerShell runs on Windows, Linux, and macOS.
+Tags:
+- command-line
+- cross-platform
+- open-source
+- powershell
+- pwsh
+- shell
+UpgradeBehavior: install

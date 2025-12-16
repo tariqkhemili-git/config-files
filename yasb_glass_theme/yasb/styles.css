@@ -13,6 +13,9 @@
   --pill-border-hover: rgba(255, 255, 255, 0.20);
 
   --pill-radius: 999px;
+
+  --blur-strength: 18px;
+  --shadow-soft: 0 12px 38px rgba(0, 0, 0, 0.28);
 }
 
 /* Base typography */
@@ -33,6 +36,20 @@
 .container-center,
 .container-right {
   background-color: rgba(0, 0, 0, 0);
+  display: flex;
+  align-items: center;
+}
+
+.container-left {
+  justify-content: flex-start;
+}
+
+.container-center {
+  justify-content: center;
+}
+
+.container-right {
+  justify-content: flex-end;
 }
 
 /* Widget spacing */
@@ -47,6 +64,9 @@
   border: 1px solid var(--pill-border);
   border-radius: var(--pill-radius);
   padding: 4px 10px;
+  backdrop-filter: blur(var(--blur-strength));
+  -webkit-backdrop-filter: blur(var(--blur-strength));
+  box-shadow: var(--shadow-soft);
 }
 
 /* Hover */

@@ -9,27 +9,27 @@
     "1": "AOC2415-5&358af74b&0&UID4352"
   },
 
-  "default_workspace_padding": 5,
-  "default_container_padding": 5,
+  "default_workspace_padding": 8,
+  "default_container_padding": 8,
   "border": true,
   "border_colours": {
-    "floating": "#0078d4",
-    "focused": "#ff0000",
-    "unfocused": "#444444"
+    "floating": "#8aadf4",
+    "focused": "#cdd6f4",
+    "unfocused": "#3c3f55"
   },
   "transparency": true,
-  "border_width": 8,
-  "border_offset": -1,
+  "border_width": 4,
+  "border_offset": 0,
   "monitors": [
     {
       "workspaces": [
-        { "name": "I", "layout": "BSP" },
-        { "name": "II", "layout": "VerticalStack" },
-        { "name": "III", "layout": "HorizontalStack" },
-        { "name": "IV", "layout": "UltrawideVerticalStack" },
-        { "name": "V", "layout": "Rows" },
-        { "name": "VI", "layout": "Grid" },
-        { "name": "VII", "layout": "RightMainVerticalStack" }
+        { "name": "1", "layout": "BSP" },
+        { "name": "2", "layout": "VerticalStack" },
+        { "name": "3", "layout": "HorizontalStack" },
+        { "name": "4", "layout": "UltrawideVerticalStack" },
+        { "name": "5", "layout": "Rows" },
+        { "name": "6", "layout": "Grid" },
+        { "name": "7", "layout": "RightMainVerticalStack" }
       ],
       "animation": {
         "enabled": true,
@@ -40,13 +40,13 @@
     },
     {
       "workspaces": [
-        { "name": "I", "layout": "BSP" },
-        { "name": "II", "layout": "VerticalStack" },
-        { "name": "III", "layout": "HorizontalStack" },
-        { "name": "IV", "layout": "UltrawideVerticalStack" },
-        { "name": "V", "layout": "Rows" },
-        { "name": "VI", "layout": "Grid" },
-        { "name": "VII", "layout": "RightMainVerticalStack" }
+        { "name": "1", "layout": "BSP" },
+        { "name": "2", "layout": "VerticalStack" },
+        { "name": "3", "layout": "HorizontalStack" },
+        { "name": "4", "layout": "UltrawideVerticalStack" },
+        { "name": "5", "layout": "Rows" },
+        { "name": "6", "layout": "Grid" },
+        { "name": "7", "layout": "RightMainVerticalStack" }
       ],
       "animation": {
         "enabled": true,

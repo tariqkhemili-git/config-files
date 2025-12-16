@@ -10,6 +10,9 @@
 
   --radius-pill: 999px;
   --radius-pop: 16px;
+
+  --blur-strength: 18px;
+  --shadow-soft: 0 12px 38px rgba(0, 0, 0, 0.28);
 }
 
 /* Tooltips */
@@ -37,6 +40,25 @@ QToolTip {
   background-color: transparent;
 }
 
+.container-left,
+.container-center,
+.container-right {
+  display: flex;
+  align-items: center;
+}
+
+.container-left {
+  justify-content: flex-start;
+}
+
+.container-center {
+  justify-content: center;
+}
+
+.container-right {
+  justify-content: flex-end;
+}
+
 /* Module pill */
 .widget {
   padding: 6px 12px;
@@ -44,6 +66,9 @@ QToolTip {
   background-color: var(--glass-bg);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-pill);
+  backdrop-filter: blur(var(--blur-strength));
+  -webkit-backdrop-filter: blur(var(--blur-strength));
+  box-shadow: var(--shadow-soft);
 }
 
 .widget:hover {
